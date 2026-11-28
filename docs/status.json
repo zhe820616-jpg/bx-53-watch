@@ -1,11 +1,19 @@
 {
   "asin": "B0HJ75X3PN",
   "product_url": "https://www.amazon.co.jp/dp/B0HJ75X3PN",
-  "checked_at": "2026-11-28T22:17:07+00:00",
-  "status": "unknown",
-  "label": "無法確認",
+  "checked_at": "2026-11-28T23:11:59+00:00",
+  "status": "in_stock",
+  "label": "找到可能可購買的出品",
   "amazon_direct": "unknown",
-  "offers": [],
+  "offers": [
+    {
+      "seller": "Tokyo Media Shop 東京本店 ネット通販部",
+      "price": "￥8,780",
+      "source": "product-page",
+      "snippet": "残り20点 ご注文はお早めに 在庫状況 について ￥8,780 ￥8,780 この商品はご指定の場所には配達できません。別の配送先を選択してください。 アメリカ合衆国にお届け 残り20点 ご注文はお早めに 在庫状況 について 数量: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 数量: 1 ￥ ￥8,780 8,780 ( ) 選択したオプションを含めます。 最初の月の支払いと選択"
+    }
+  ],
   "taiwan_shipping": "需登入 Amazon 並以台灣地址結帳確認",
-  "message": "503 Server Error: Service Unavailable for url: https://www.amazon.co.jp/dp/B0HJ75X3PN"
+  "message": "僅依公開頁面判讀；請點商品頁確認賣家、庫存及台灣配送。",
+  "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-53 オールインワンセット"
 }
